@@ -1,0 +1,7 @@
+C:\Users\laibaiqbal\Desktop\Assignment\obj\Debug\Assignment.csproj.AssemblyReference.cache
+C:\Users\laibaiqbal\Desktop\Assignment\obj\Debug\Assignment.csproj.CoreCompileInputs.cache
+C:\Users\laibaiqbal\Desktop\Assignment\bin\Debug\Assignment.exe.config
+C:\Users\laibaiqbal\Desktop\Assignment\bin\Debug\Assignment.exe
+C:\Users\laibaiqbal\Desktop\Assignment\bin\Debug\Assignment.pdb
+C:\Users\laibaiqbal\Desktop\Assignment\obj\Debug\Assignment.exe
+C:\Users\laibaiqbal\Desktop\Assignment\obj\Debug\Assignment.pdb
